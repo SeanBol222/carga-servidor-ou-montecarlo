@@ -7,8 +7,7 @@ Proyecto final de Procesos Estocásticos (Universidad Distrital).
 | Ruta | Contenido |
 |---|---|
 | `proyecto.ipynb` | Código completo: Euler–Maruyama, verificaciones, validación de Monte Carlo y decisión de réplicas |
-| `figuras/` | Figuras generadas por el cuaderno |
-| `resultados/` | Cuadro de métricas y valores numéricos en formato LaTeX (`tabla_metricas.tex`, `valores.tex`) y `resultados.json` |
+| `figuras/` | Figuras generadas por el cuaderno (las dos del reporte) |
 
 ## Reproducir
 
