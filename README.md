@@ -2,6 +2,8 @@
 
 Proyecto final de Procesos Estocásticos (Universidad Distrital).
 
+📺 **Video de explicación del código:** https://youtu.be/hFMEVSGPAKM
+
 ## Estructura
 
 | Ruta | Contenido |
